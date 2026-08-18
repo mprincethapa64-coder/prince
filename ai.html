@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Ammo Supply | Premium Ammunition Store</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Age Notice Banner -->
+  <div class="age-banner">
+    <p>⚠ Must be 18+ to purchase ammunition. Valid ID required at pickup.</p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <span class="logo-icon">◆</span>
+        MICHAEL AMMO
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="hero-tag">Trusted Since Day One</p>
+      <h1>Premium Ammunition<br><span>Built for Performance</span></h1>
+      <p class="hero-desc">Quality rounds for sport shooting, hunting, and personal defense. Michael Ammo Supply — reliability you can count on.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary">Browse Ammo</a>
+        <a href="#contact" class="btn btn-outline">Contact Michael</a>
+      </div>
+    </div>
+    <div class="hero-features container">
+      <div class="feature">
+        <span class="feature-icon">🎯</span>
+        <h3>Precision</h3>
+        <p>Factory-tested quality</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🛡</span>
+        <h3>Reliable</h3>
+        <p>Trusted brands only</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📦</span>
+        <h3>Fast Pickup</h3>
+        <p>Ready when you are</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-tag">About the Store</span>
+          <h2>Meet Michael — Your Ammo Expert</h2>
+          <p>Welcome to Michael Ammo Supply. Owned and operated by Michael, we're dedicated to providing shooters, hunters, and sport enthusiasts with top-grade ammunition at fair prices.</p>
+          <p>Every product in our inventory is sourced from reputable manufacturers and stored in climate-controlled conditions to ensure peak performance.</p>
+          <div class="owner-card">
+            <div class="owner-avatar">M</div>
+            <div>
+              <h4>Michael</h4>
+              <p>Store Owner & Specialist</p>
+              <a href="mailto:micheal34@gmail.com">micheal34@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-box">
+            <span class="stat-num">50+</span>
+            <span class="stat-text">Caliber Options</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">100%</span>
+            <span class="stat-text">Quality Guaranteed</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">24/7</span>
+            <span class="stat-text">Order Support</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">5K+</span>
+            <span class="stat-text">Happy Customers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Inventory</span>
+        <h2>Ammunition Catalog</h2>
+        <p>Browse our selection by caliber and application</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="pistol">Pistol</button>
+        <button class="filter-tab" data-filter="rifle">Rifle</button>
+        <button class="filter-tab" data-filter="shotgun">Shotgun</button>
+        <button class="filter-tab" data-filter="specialty">Specialty</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories section">
+    <div class="container">
+      <div class="categories-grid">
+        <article class="category-card">
+          <div class="category-icon">🔫</div>
+          <h3>Pistol Ammo</h3>
+          <p>9mm, .45 ACP, .40 S&W, .380 Auto & more</p>
+        </article>
+        <article class="category-card">
+          <div class="category-icon">🎯</div>
+          <h3>Rifle Ammo</h3>
+          <p>.223/5.56, .308 Win, .30-06, 7.62x39 & more</p>
+        </article>
+        <article class="category-card">
+          <div class="category-icon">💥</div>
+          <h3>Shotgun Shells</h3>
+          <p>12 Gauge, 20 Gauge, birdshot, buckshot & slugs</p>
+        </article>
+        <article class="category-card">
+          <div class="category-icon">⭐</div>
+          <h3>Specialty Rounds</h3>
+          <p>Hollow point, FMJ, soft point & match grade</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2>Contact Michael</h2>
+          <p>Questions about availability, bulk orders, or specific calibers? Reach out directly — Michael responds personally to every inquiry.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">👤</div>
+              <div>
+                <h4>Owner</h4>
+                <p>Michael</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <h4>Email / Username</h4>
+                <a href="mailto:micheal34@gmail.com">micheal34@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:9826278426">9826278426</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <h4>Store Hours</h4>
+                <p>Mon – Fri: 9:00 AM – 7:00 PM<br>Sat: 10:00 AM – 5:00 PM<br>Sun: Closed</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send an Inquiry</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label for="caliber">Caliber / Product</label>
+            <input type="text" id="caliber" name="caliber" placeholder="e.g. 9mm FMJ, .308 Win">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Quantity, questions, or bulk order details"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <p class="form-success" id="formSuccess">Message sent! Michael will reply soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">◆</span>
+            MICHAEL AMMO
+          </a>
+          <p>Premium ammunition supply operated by Michael. Quality, reliability, and expert service for every shooter.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>Michael</p>
+          <p><a href="mailto:micheal34@gmail.com">micheal34@gmail.com</a></p>
+          <p><a href="tel:9826278426">9826278426</a></p>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <p><strong>Legal Notice:</strong> All sales subject to local, state, and federal laws. Purchaser must be of legal age and possess valid identification. Michael Ammo Supply reserves the right to refuse any sale.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Michael Ammo Supply. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
